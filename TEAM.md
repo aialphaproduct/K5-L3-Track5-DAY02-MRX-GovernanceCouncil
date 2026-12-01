@@ -9,12 +9,12 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | aialphaproduct | | | Chủ tịch hội đồng / Quan sát viên | Điều hành phiên, biên bản 0003 |
-| 2 | hann1holic | | | Trưởng Marketing | Trình bày đề xuất MKT-07 |
-| 3 | kienHD03 | | | Trưởng khối Vận hành (owner) | Biên bản 0002, ký Phần A |
-| 4 | Thanhnt-da | | | Steward dữ liệu chuyến đi | Kiểm tra chất lượng dữ liệu |
-| 5 | bngcVu | | | DPO | Căn cứ pháp lý, Luật 91/2025 |
-| 6 | dungtran16042003-afk | | | Trưởng Data Engineering | Phương án kỹ thuật, RACI |
+| 1 | aialphaproduct | Lưu Thanh Mỹ|2A202603532 | Chủ tịch hội đồng / Quan sát viên | Điều hành phiên, biên bản 0003 |
+| 2 | hann1holic |Lê Huy Anh | 2A202603786| Trưởng Marketing | Trình bày đề xuất MKT-07 |
+| 3 | kienHD03 | Hoàng Đăng Kiên| 2A202603636| Trưởng khối Vận hành (owner) | Biên bản 0002, ký Phần A |
+| 4 | Thanhnt-da |Nguyễn Trường Thành | 2A202603512| Steward dữ liệu chuyến đi | Kiểm tra chất lượng dữ liệu |
+| 5 | bngcVu |Bùi Ngọc Vũ |2A202603463 | DPO | Căn cứ pháp lý, Luật 91/2025 |
+| 6 | dungtran16042003-afk |Nguyễn Tấn Dũng |2A202603734 | Trưởng Data Engineering | Phương án kỹ thuật, RACI |
 
 ## INDIVIDUAL
 
