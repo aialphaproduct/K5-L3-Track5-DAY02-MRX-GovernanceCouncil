@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 02
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm**: Nhóm 3
+- **Lớp**: Track 5
 
 ## Thành viên và phân công
 
@@ -9,8 +9,12 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Vai trong phiên họp | Phần việc phụ trách |
 |---:|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | aialphaproduct | | | Chủ tịch hội đồng / Quan sát viên | Điều hành phiên, biên bản 0003 |
+| 2 | hann1holic | | | Trưởng Marketing | Trình bày đề xuất MKT-07 |
+| 3 | kienHD03 | | | Trưởng khối Vận hành (owner) | Biên bản 0002, ký Phần A |
+| 4 | Thanhnt-da | | | Steward dữ liệu chuyến đi | Kiểm tra chất lượng dữ liệu |
+| 5 | bngcVu | | | DPO | Căn cứ pháp lý, Luật 91/2025 |
+| 6 | dungtran16042003-afk | | | Trưởng Data Engineering | Phương án kỹ thuật, RACI |
 
 ## INDIVIDUAL
 
