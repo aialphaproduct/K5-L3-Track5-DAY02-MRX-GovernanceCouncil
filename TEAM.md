@@ -20,9 +20,9 @@
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài reflection cá nhân nộp riêng trên LMS.
 
-### @ten-github
+### @aialphaproduct
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp**: Làm Chủ tịch hội đồng, điều hành phiên họp và chốt quyết định cho 2 phần MKT-07
+- **Điều tôi học được**: Hiểu tầng owner và hội đồng khác nhau ở tín hiệu leo thang, không phải cứ quan trọng là lên hội đồng
 
 PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
