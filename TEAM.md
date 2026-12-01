@@ -1,6 +1,6 @@
 # TEAM · Track 5 · Day 02
 
-- **Tên nhóm**: Nhóm 3
+- **Tên nhóm**: MRX
 - **Lớp**: Track 5
 
 ## Thành viên và phân công
