@@ -25,4 +25,14 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp**: Làm Chủ tịch hội đồng, điều hành phiên họp và chốt quyết định cho 2 phần MKT-07
 - **Điều tôi học được**: Hiểu tầng owner và hội đồng khác nhau ở tín hiệu leo thang, không phải cứ quan trọng là lên hội đồng
 
+### @bngcVu
+
+- **Phần tôi đã đóng góp**: Soát căn cứ pháp lý cho cả 2 biên bản — phát hiện điểm đón/trả có thể là dữ liệu nhạy cảm theo NĐ 356/2025, trường đồng ý nhận khuyến mãi chưa đủ làm căn cứ nếu không nhắc đến dữ liệu chuyến đi, và mâu thuẫn về thời điểm lập hồ sơ đánh giá tác động trong biên bản 0002
+- **Điều tôi học được**: Căn cứ pháp lý phải trích đúng điều khoản và giải thích vì sao điều đó áp dụng, không dừng ở "cần đồng ý"; dữ liệu vị trí từ GPS gần như chắc chắn thuộc dữ liệu nhạy cảm theo NĐ 356/2025
+
+### @dungtran16042003-afk
+
+- **Phần tôi đã đóng góp**: Soát toàn bộ PR theo SUBMISSION, RUBRIC và handout 04, 07, 08 — phát hiện PR trỏ sai repo, RACI lệch biên bản ở 5 ô, điều kiện thiếu ngưỡng và hạn cụ thể, Điều 7 thiếu khoản, Điều 8 bị viện dẫn sai
+- **Điều tôi học được**: Mỗi điều kiện phải có người làm, thước đo, ngưỡng và hạn cụ thể mới kiểm tra được; RACI và biên bản phải nhất quán về vai trò của từng người
+
 PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
