@@ -25,6 +25,11 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp**: Làm Chủ tịch hội đồng, điều hành phiên họp và chốt quyết định cho 2 phần MKT-07
 - **Điều tôi học được**: Hiểu tầng owner và hội đồng khác nhau ở tín hiệu leo thang, không phải cứ quan trọng là lên hội đồng
 
+### @kienHD03
+
+- **Phần tôi đã đóng góp**: Giữ vai Trưởng khối Vận hành (owner), công bố 40 khiếu nại tháng trước, đặt ranh giới rủi ro cho hội đồng, ký quyết định (A) Phần A với điều kiện kiểm tra được, giữ vai C ở Phần B
+- **Điều tôi học được**: Owner ký (A) không có nghĩa là gánh rủi ro thay người khác — quyền của owner nằm ở chỗ đặt điều kiện kiểm tra được, ngưỡng dừng và ngày xem lại cụ thể; đưa quyết định đúng tầng giúp tổ chức không nghẽn và không né tránh trách nhiệm
+
 ### @bngcVu
 
 - **Phần tôi đã đóng góp**: Soát căn cứ pháp lý cho cả 2 biên bản — phát hiện điểm đón/trả có thể là dữ liệu nhạy cảm theo NĐ 356/2025, trường đồng ý nhận khuyến mãi chưa đủ làm căn cứ nếu không nhắc đến dữ liệu chuyến đi, và mâu thuẫn về thời điểm lập hồ sơ đánh giá tác động trong biên bản 0002
