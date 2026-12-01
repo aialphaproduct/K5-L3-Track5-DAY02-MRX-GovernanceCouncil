@@ -41,3 +41,19 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Điều tôi học được**: Mỗi điều kiện phải có người làm, thước đo, ngưỡng và hạn cụ thể mới kiểm tra được; RACI và biên bản phải nhất quán về vai trò của từng người
 
 PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
+
+### @Thanhnt-da
+
+
+### Phần tôi đã đóng góp
+Trong vai trò **Data Steward của dữ liệu chuyến đi**, tôi rà soát và đánh giá mức độ sẵn sàng, tính hợp lệ cũng như các rủi ro tiềm ẩn của dữ liệu:
+- **Chất lượng dữ liệu:** Phát hiện khoảng 7% số điện thoại sai định dạng.
+- **Tính đầy đủ theo thời gian:** Trường “đồng ý nhận khuyến mãi” chỉ được ghi nhận từ 03/2026; hiện khoảng 55% hành khách đã bật tùy chọn này.
+- **Rủi ro quyền riêng tư:** Dữ liệu điểm đón và trả lặp lại có thể tiết lộ địa chỉ nhà hoặc nơi làm việc của hành khách.
+
+### Điều tôi học được
+Data Steward là người nắm bắt tình trạng thực tế của dữ liệu, nhận diện các lỗi hiện hữu trong Database, đánh giá các rủi ro và Raise (đưa ra cảnh báo) đến những phòng ban hoặc vai trò có thẩm quyền xử lý.
+
+Steward không phải là người trực tiếp phê duyệt hay ra quyết định cuối cùng, mà là người theo dõi, duy trì và truyền đạt các chính sách, quy định cùng tình trạng dữ liệu hiện hành.
+
+Trong mô hình RACI, Steward có thể đảm nhận vai trò **I (Informed)** trong các quyết định thuộc thẩm quyền của Data Owner, đồng thời tham gia các hoạt động quản lý dữ liệu tùy theo phân công thực tế.
