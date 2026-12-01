@@ -40,20 +40,13 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - **Phần tôi đã đóng góp**: Soát toàn bộ PR theo SUBMISSION, RUBRIC và handout 04, 07, 08 — phát hiện PR trỏ sai repo, RACI lệch biên bản ở 5 ô, điều kiện thiếu ngưỡng và hạn cụ thể, Điều 7 thiếu khoản, Điều 8 bị viện dẫn sai
 - **Điều tôi học được**: Mỗi điều kiện phải có người làm, thước đo, ngưỡng và hạn cụ thể mới kiểm tra được; RACI và biên bản phải nhất quán về vai trò của từng người
 
-PR của bài nhóm hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản gửi qua PR. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
-
 ### @Thanhnt-da
 
+- **Phần tôi đã đóng góp**:Trong vai trò Data Steward của dữ liệu chuyến đi, tôi rà soát và đánh giá mức độ sẵn sàng, tính hợp lệ cũng như các rủi ro tiềm ẩn của dữ liệu:Chất lượng dữ liệu: Phát hiện khoảng 7% số điện thoại sai định dạng.Tính đầy đủ theo thời gian:Trường “đồng ý nhận khuyến mãi” chỉ được ghi nhận từ 03/2026; hiện khoảng 55% hành khách đã bật tùy chọn này.Rủi ro quyền riêng tư:Dữ liệu điểm đón và trả lặp lại có thể tiết lộ địa chỉ nhà hoặc nơi làm việc của hành khách.
+- **Điều tôi học được**: Data Steward là người nắm bắt tình trạng thực tế của dữ liệu, nhận diện các lỗi hiện hữu trong Database, đánh giá các rủi ro và Raise (đưa ra cảnh báo) đến những phòng ban hoặc vai trò có thẩm quyền xử lý.Steward không phải là người trực tiếp phê duyệt hay ra quyết định cuối cùng, mà là người theo dõi, duy trì và truyền đạt các chính sách, quy định cùng tình trạng dữ liệu hiện hành.Trong mô hình RACI, Steward có thể đảm nhận vai trò I (Informed) trong các quyết định thuộc thẩm quyền của Data Owner, đồng thời tham gia các hoạt động quản lý dữ liệu tùy theo phân công thực tế.
 
-### Phần tôi đã đóng góp
-Trong vai trò **Data Steward của dữ liệu chuyến đi**, tôi rà soát và đánh giá mức độ sẵn sàng, tính hợp lệ cũng như các rủi ro tiềm ẩn của dữ liệu:
-- **Chất lượng dữ liệu:** Phát hiện khoảng 7% số điện thoại sai định dạng.
-- **Tính đầy đủ theo thời gian:** Trường “đồng ý nhận khuyến mãi” chỉ được ghi nhận từ 03/2026; hiện khoảng 55% hành khách đã bật tùy chọn này.
-- **Rủi ro quyền riêng tư:** Dữ liệu điểm đón và trả lặp lại có thể tiết lộ địa chỉ nhà hoặc nơi làm việc của hành khách.
+### @hann1holic
 
-### Điều tôi học được
-Data Steward là người nắm bắt tình trạng thực tế của dữ liệu, nhận diện các lỗi hiện hữu trong Database, đánh giá các rủi ro và Raise (đưa ra cảnh báo) đến những phòng ban hoặc vai trò có thẩm quyền xử lý.
+- **Phần tôi đã đóng góp**:Tôi đóng vai Trưởng Marketing và trình bày hai phần của đề xuất MKT-07. Với Phần A, tôi giải thích mục tiêu dùng SMS khuyến mãi để tăng 10% chuyến đi lặp lại trong quý I/2027. Với Phần B, tôi giải thích vì sao khoản đối tác bảo hiểm trả theo số khách trong danh sách được kỳ vọng giúp bù chi phí khuyến mãi.
 
-Steward không phải là người trực tiếp phê duyệt hay ra quyết định cuối cùng, mà là người theo dõi, duy trì và truyền đạt các chính sách, quy định cùng tình trạng dữ liệu hiện hành.
-
-Trong mô hình RACI, Steward có thể đảm nhận vai trò **I (Informed)** trong các quyết định thuộc thẩm quyền của Data Owner, đồng thời tham gia các hoạt động quản lý dữ liệu tùy theo phân công thực tế.
+- **Điều tôi học được**: Qua trao đổi với Steward, DPO và Data Engineering, tôi hiểu rằng lọc được khách đã bật nhận khuyến mãi mới xác nhận hệ thống có thể tạo danh sách gửi. Trước khi triển khai, Marketing còn phải xác nhận khách đã đồng ý cho dùng lịch sử chuyến đi để chọn người nhận và chỉ sử dụng thông tin cần thiết cho chiến dịch.
